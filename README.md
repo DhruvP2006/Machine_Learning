@@ -172,3 +172,19 @@ weighted avg       0.86      0.86      0.86      3804
       4. R^2 - Coefficient of Determination
         TSS = Sum of (differences in value and mean value)^2
         R^2 = 1-  (Sum of Residual^2/TSS) 
+
+
+- Neural Networks
+  These are inspired by the human brains.
+  a. Neurons - A node that holds a number between 0 and 1. The number is called its "Activaiton"
+  b. Network - A system of interconnected layers of neurons
+  
+  It consists of mulitple layers, and each layer consists of multiple neurons
+  a. Input layer - 
+  b. Output layer -
+  c. Hidden layer - 
+
+  The activation of the neurons in the next layer are basically the sum of the product of the activation of the neurons of the previous layer and weights. We can add a bias to this as well
+  This can give us a value which is not within 0 and 1.
+  To tackle this we make use of a function which can squish the value to between 0 and 1, which is usaually a sigmoid function.
+  weights - These are the values which are mulitplied with activations in between 2 layers to get the activations for neurons in the next layer.
